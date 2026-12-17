@@ -15,6 +15,10 @@ experience:
     date_start: "2026-12-17"
     description: "Two of our papers were accepted to the NeurIPS 2026 Evaluations and Datasets Track. [BehaviorBench](./publication/nips2026_behaviorbench/) evaluates how well models predict user beliefs and decisions from real-world behavioral traces. [JARVIS-Bench](./publication/nips2026_jarvisbench/) evaluates personal intelligence agents using long-term daily logs from real users."
 
+  - title: "GeoGNN published at CIKM 2026"
+    date_start: "2026-11-06"
+    description: "Our paper [GeoGNN: Quantifying and Mitigating Semantic Drift in Text-Attributed Graphs](./publication/cikm2026_geognn/) was published in the CIKM 2026 proceedings. It measures semantic drift in text-attributed graphs and uses geodesic aggregation to reduce it."
+
   - title: "AI4AI at Test-Time published in TMLR"
     date_start: "2026-11-01"
     description: "Our paper [AI4AI at Test-Time: Strong-to-Weak Capability Transfer through Agent Harness](./publication/tmlr2026_ai4ai/) was published in Transactions on Machine Learning Research. It studies how stronger models can build inference-time harnesses that improve weaker models’ performance without updating their weights."
