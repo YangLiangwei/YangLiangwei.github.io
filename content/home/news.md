@@ -15,6 +15,10 @@ experience:
     date_start: "2026-12-17"
     description: "Two of our papers were accepted to the NeurIPS 2026 Evaluations and Datasets Track. [BehaviorBench](./publication/nips2026_behaviorbench/) evaluates how well models predict user beliefs and decisions from real-world behavioral traces. [JARVIS-Bench](./publication/nips2026_jarvisbench/) evaluates personal intelligence agents using long-term daily logs from real users."
 
+  - title: "AI4AI at Test-Time published in TMLR"
+    date_start: "2026-11-01"
+    description: "Our paper [AI4AI at Test-Time: Strong-to-Weak Capability Transfer through Agent Harness](./publication/tmlr2026_ai4ai/) was published in Transactions on Machine Learning Research. It studies how stronger models can build inference-time harnesses that improve weaker models’ performance without updating their weights."
+
   - title: "Agent memory survey published in TMLR"
     date_start: "2026-07-01"
     description: "Our paper [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](./publication/tmlr2026_agentmemorysurvey/) was published in Transactions on Machine Learning Research and received its Survey Certification."
