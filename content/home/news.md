@@ -11,6 +11,10 @@ design:
   columns: '2'
 
 experience:
+  - title: "Two papers accepted at NeurIPS 2026"
+    date_start: "2026-12-17"
+    description: "Two of our papers were accepted to the NeurIPS 2026 Evaluations and Datasets Track. [BehaviorBench](./publication/nips2026_behaviorbench/) evaluates how well models predict user beliefs and decisions from real-world behavioral traces. [JARVIS-Bench](./publication/nips2026_jarvisbench/) evaluates personal intelligence agents using long-term daily logs from real users."
+
   - title: "Paper accepted by ICLR"
     date_start: "2026-02-19"
     description: "Our paper *Entropy-Based Block Pruning for Efficient Large Language Models* has been accepted by ICLR2026 ! We firstly investigate the entropy dynamics within LLMs and observe interesting findings. See you in Brazil"
